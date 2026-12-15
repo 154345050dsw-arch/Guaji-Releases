@@ -5,8 +5,20 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>瓜叽 Guaji</title>
     <sparkle:bundleIdentifier>local.guaji.desktop</sparkle:bundleIdentifier>
     <link>https://github.com/154345050dsw-arch/Guaji-Releases/releases</link>
+    <item>
+      <title>瓜叽 1.8.0</title>
+      <pubDate>Tue, 15 Dec 2026 08:51:18 GMT</pubDate>
+      <sparkle:version>2016000</sparkle:version>
+      <sparkle:shortVersionString>1.8.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="plain-text">瓜叽 1.8.0
+
+- 安装包内置 Hello Kitty 和美乐蒂两款皮肤，现在共有九种皮肤，与本地版本一致。
+- 其余功能保持不变。旧版用户可从菜单栏的仓鼠图标选择「检查更新…」；1.6 及更早版本需要手动安装一次本版。</description>
+      <enclosure url="https://github.com/154345050dsw-arch/Guaji-Releases/releases/download/v1.8.0/Guaji-1.8.0.zip" type="application/octet-stream" length="7043735" sparkle:edSignature="TJbebRoXUpqLTjvwH1nmucNSh7+PwwnQM+rlvpRdEwiwZ9PpgcomngiYkx5sjbiBWo9pK03YrFR1OzI++RlLDQ=="></enclosure>
+    </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: wo8Lf7DXYy7oS22THpUXy8c5lMwrowmJuQQpMYlRH+IIWxUMsIR22eBrZTy/Sm9jRReYAS/XBRY4ZB7ycFNtDg==
-length: 597
+edSignature: 43BtAS8s8Ck53ur0dWKWIHNoI0O76WIrjHwK29116Q0JIb051b1Vmj244Gudx1srGHGXXNARLZgtn6ICNGozBg==
+length: 1526
 -->
